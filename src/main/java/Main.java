@@ -35,8 +35,8 @@ public class Main {
                     } else {
                         System.out.println("Number out of range.");
                     }
-                } catch (Exception e) {
-                    System.out.println("Invalid Input");
+                } catch (NumberFormatException e) {
+                    System.out.println("Invalid Input: " + e.getMessage());
                 }
             }
             while (true) {
